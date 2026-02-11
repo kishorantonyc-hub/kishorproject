@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int number1 = 56; // First number
+    int number2 = 34; // Second number
+    int difference = number1 - number2; // Perform subtraction
+
+    // Print the result
+    printf("The difference is: %d\\n", difference);
+
+    return 0;
+}
