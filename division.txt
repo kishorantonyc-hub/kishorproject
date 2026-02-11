@@ -1,0 +1,20 @@
+ #include <stdio.h>
+
+int main() {
+    int dividend = 20;
+    int divisor = 3;
+    int quotient;
+    int remainder;
+
+    // Calculate quotient using the / operator
+    quotient = dividend / divisor;
+
+    // Calculate remainder using the % operator
+    remainder = dividend % divisor;
+
+    printf("For the division %d / %d:\n", dividend, divisor);
+    printf("Quotient: %d\n", quotient);   // Output: 6
+    printf("Remainder: %d\n", remainder); // Output: 2
+
+    return 0;
+}
